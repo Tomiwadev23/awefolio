@@ -1,0 +1,23 @@
+.navbr{
+  box-shadow: 1px 1px 9px rgba(0,0,0,1);
+}
+.opp{
+  transform: translateY(0);
+  visibility: visible;
+  background-color: red;
+}
+.hid{
+  opacity: 1;
+  display: block;
+}
+.guy{
+
+}
+@media (max-width: 575.98px) {
+  .navbr{
+    height:60px;
+    padding:10px;
+
+  }
+}
+

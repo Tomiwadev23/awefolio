@@ -1,0 +1,49 @@
+<div>
+    <section id="hero" class="section">
+        <app-hero>
+
+        </app-hero>
+    </section>
+    <section id="about" class="section">
+        <app-about></app-about>
+    </section>
+
+    <section id="project" class="section">
+        <app-project>
+
+        </app-project>
+    </section>
+    <section id="skill" class="section">
+        <app-skill>
+
+        </app-skill>
+    </section>
+
+    <section id="contact" class="section">
+        <app-contact>
+
+        </app-contact>
+    </section>
+
+    <div class=" bg-white/20 backdrop-blur-md  z-[1000] transition-transform duration-300 ease-in-out  w-full h-[95vh]  overflow-hidden pt-6 px-3 rounded-t-3xl rounded-t-4xl fixed bottom-0 "
+        [class.translate-y-full]="!modalService.isModal()" [class.translate-y-0]="modalService.isModal()">
+
+        <div class="w-full flex items-center justify-end  py-2 px-3">
+            <lucide-icon [img]="x" class="text-white" (click)="modalService.closeModal()"></lucide-icon>
+        </div>
+        @if(modalService.selectedProject()){
+        <div #galleryContainer class="bg-green-600 w-full h-full rounded-2xl">
+            <a [href]="modalService.selectedProject()">
+                <img [src]="modalService.selectedProject()" class="w-full h-full object-cover rounded-xl cursor-pointer" />
+            </a>
+        </div>
+        }
+
+
+
+
+    </div>
+
+
+
+</div>

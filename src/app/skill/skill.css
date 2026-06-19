@@ -1,0 +1,39 @@
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+@media (min-width: 320px) and (max-width: 575.98px) {
+    .hh {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+}
+
+.bgc {
+    background-image: url('https://res.cloudinary.com/dfeivx6bf/image/upload/angular_2_rt6nmo');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+.bge {
+    background-image: url('https://i.pinimg.com/736x/75/11/c0/7511c0b10baebeb39fa197c6a5b49604.jpg');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}
+.bgf {
+    background-image: url('https://www.adobe.com/products/photoshop/media_135d53431c634cae41f50df2fe22028fe396166a2.png?width=2000&format=webply&optimize=medium');
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+}

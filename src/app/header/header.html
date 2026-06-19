@@ -1,0 +1,132 @@
+<header
+  class="fixed navbr  transition-transform duration-700 ease-in-out w-[full]  h-18    z-50  right-0 left-0 flex flex-row justify-between items-center px-10 bg-black "
+  [class.-translate-y-full]="isHidden">
+  <div class="w-fit h-[80%] flex items-center justify-center    ">
+    <div class="logo  items-center justify-center flex w-fit h-[100%] px-3 skew-x-[-20deg]">
+      <span class=" ll font-bold text-2xl text-white    ">
+        Awe. <span class="text-blue-500">Com</span>
+      </span>
+    </div>
+
+  </div>
+
+  <div
+    class=" w-[70%] flex-grow max-w-[700px] backdrop-blur-lg bg-white/15 h-[80%] rounded-full hidden lg:flex    overflow-hidden px-3     ">
+
+    <ul class="flex flex-row justify-between items-center w-full  h-full  text-white gap-1">
+      <li routerLink="/" [fragment]="'hero'" routerLinkActive="bactive" [routerLinkActiveOptions]="{ exact: false }"
+        class="list"><a>Home</a></li>
+      <li routerLink="/" [fragment]="'about'" routerLinkActive="bactive" [routerLinkActiveOptions]="{ exact: false }"
+        class="list"><a>About</a></li>
+      <li routerLink="/" [fragment]="'project'" routerLinkActive="bactive" [routerLinkActiveOptions]="{ exact: false }"
+        class="list"><a>Services</a></li>
+
+      <li routerLink="/" [fragment]="'skill'" routerLinkActive="bactive" [routerLinkActiveOptions]="{ exact: false }"
+        class="list"><a>Projects</a></li>
+      <li routerLink="/" [fragment]="'contact'" routerLinkActive="bactive" [routerLinkActiveOptions]="{ exact: false }"
+        class="li bg-[#2563EB] rounded-full px-2 flex items-center justify-between w-[26%] max-w-[180px] h-[80%] text-white gap-2 font-semibold group">
+        <a>
+          Contact Me</a>
+        <div class=" p-2 rounded-full mr-[-2px] bg-white backdrop-blur-sm group-hover:scale-110 transition-transform">
+          <lucide-icon [img]="Phone" class="w-5 h-5  text-[#2563EB] "></lucide-icon>
+
+        </div>
+
+
+
+
+      </li>
+
+
+
+    </ul>
+
+
+  </div>
+  <!-- <div class="flex items-center justify-center w-[20%] h-[90%] ">
+    <button class="contact  h-full flex items-center px-4 w rounded-full w-[166px] bg-white ">
+        <span class="text-black font-sans font-semibold flex justify-between items-center flex-row">
+            Contact Me
+                
+
+        </span>
+    </button>
+</div> -->
+  <div class="2xl:hidden xl:hidden lg:hidden ">
+    <lucide-icon [img]="Menu" [size]="30" class="text-white" (click)="toggle()"></lucide-icon>
+  </div>
+
+
+
+
+
+</header>
+
+<div
+  class=" overlay  opacity-0 hidden lg:hidden    fixed top-0 left-0 right-0 bottom-0 bg-black/50 z-[999] transition-opacity duration-300 ease-in-out backdrop-blur-sm "
+  [class.hid]="isOpen()" (click)="toggle()">
+
+</div>
+<div
+  class="  2xl:hidden xl:hidden lg:hidden  bg-black   top-0 -translate-x-96 h-full overflow-hidden py-5 w-[300px] md:w-[400px] fixed   shadow-lg z-[1000] transition-transform duration-300 ease-in-out  "
+    [class.translate-x-0]="isOpen()">
+
+  <!-- Top Section -->
+  <div class="flex items-center justify-between h-16 px-4 border-b border-gray-200 dark:border-gray-700">
+    <!-- Logo -->
+    <div class="flex items-center">
+      <span class="font-bold text-2xl text-white">
+        Awe. <span class="text-blue-500">Com</span>
+      </span>
+    </div>
+    <div class=" w-fit h-fit flex justify-center items-center">
+      <lucide-icon [img]="X" class="text-white" (click)="toggle()"></lucide-icon>
+      
+    </div>
+
+    <!-- Dark/Light Mode Toggle -->
+
+  </div>
+
+  <!-- Navigation -->
+  <nav class="mt-6 px-4" (click)="toggle()">
+    <ul class="space-y-3" (click)="toggle()">
+      <li class="rot">
+        <a routerLink="/" fragment="hero" routerLinkActive="guy" [routerLinkActiveOptions]="{exact: false}"
+          class="flex items-center gap-3 text-white  transition">
+          <lucide-icon [img]="home" class="w-5 h-5"></lucide-icon>
+          <span>Home</span>
+        </a>
+      </li>
+      <li class="rot">
+        <a class="text-" routerLink="/" fragment="about" routerLinkActive="guy"
+          [routerLinkActiveOptions]="{exact: false}" class="flex items-center gap-3 text-white  transition">
+          <lucide-icon [img]="User" class="w-5 h-5"></lucide-icon>
+          <span>About</span>
+        </a>
+      </li>
+      <li class="rot">
+        <a routerLink="/" fragment="project" routerLinkActive="guy" [routerLinkActiveOptions]="{exact: false}"
+          class="flex items-center gap-3 text-white  transition">
+          <lucide-icon [img]="Folder" class="w-5 h-5"></lucide-icon>
+          <span>Services</span>
+        </a>
+      </li>
+      <li class="rot">
+        <a routerLink="/" fragment="skill" routerLinkActive="guy" [routerLinkActiveOptions]="{exact: false}"
+          class="flex items-center gap-3 text-white transition">
+          <lucide-icon [img]="pallet" class="w-5 h-5"></lucide-icon>
+          <span>Projects</span>
+        </a>
+      </li>
+      <li class="rot">
+        <a routerLink="/" fragment="contact" routerLinkActive="guy" [routerLinkActiveOptions]="{exact: false}"
+          class="flex items-center gap-3 text-white  transition">
+          <lucide-icon [img]="Mail" class="w-5 h-5"></lucide-icon>
+          <span>Contact</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+</div>
+<!-- Sidebar Container -->

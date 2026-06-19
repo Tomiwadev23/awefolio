@@ -1,0 +1,225 @@
+.bgd {
+    background-position: center;
+    background-size: cover;
+
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.7s linear;
+}
+
+.some {
+    animation: slideup 0.8s;
+    transition: all ease-in;
+}
+
+@keyframes slideup {
+    0% {
+        transform: translateY(300px);
+        opacity: 0
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.sam {
+    animation: slideup 1s;
+
+    transition: all ease-in;
+}
+
+@keyframes slideup {
+    0% {
+        transform: translateY(300px);
+        opacity: 0
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.sem {
+    animation: scaleup 1s ;
+
+    transition: all linear;
+}
+
+
+
+/* Tiny Screens (Old Small Phones) - < 320px */
+@media (max-width: 319.98px) {
+       .sem {
+        animation: slider 1s;
+        width: 100%;
+        padding:20px 
+    }
+}
+
+@media (max-width: 575.98px) {
+    .sty {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+
+    }
+
+    .sem {
+        animation: slider 1s;
+        width: 100%;
+        padding:20px 
+    }
+
+    
+@keyframes slider {
+    0% {
+        transform: translateY(300px);
+        opacity: 0
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+    .afw {
+        font-size: 20px;
+    }
+
+    .hi {
+        font-size: 30px;
+    }
+
+    .tt {
+        font-size: 30px;
+
+    }
+
+    .free {
+        font-size: 17px;
+
+    }
+
+    .pad {
+        padding: 20px;
+        width: fit-content;
+    }
+
+    .spa1 {
+        font-size: 20px;
+    }
+
+    .spa2 {
+        font-size: 20px;
+
+    }
+
+    .vp {
+        padding: 1px 1px;
+        font-size: 14px;
+    }
+
+    .gt {
+        padding: 1px 1px;
+        font-size: 14px;
+    }
+    .ex{
+        padding:10px;
+    }
+}
+
+@media (min-width: 576px) and (max-width: 767.98px) { 
+  .sty {
+        display: flex;
+        flex-direction: column;
+        padding: 0;
+
+    }
+
+    .sem {
+        animation: slider 1s;
+        width: 100%;
+        padding:20px 
+    }
+
+    .afw {
+        font-size: 20px;
+    }
+
+    .hi {
+        font-size: 30px;
+    }
+
+    .tt {
+        font-size: 30px;
+
+    }
+
+    .free {
+        font-size: 17px;
+
+    }
+
+    .pad {
+        padding: 20px;
+        width: fit-content;
+    }
+
+    .spa1 {
+        font-size: 20px;
+    }
+
+    .spa2 {
+        font-size: 20px;
+
+    }
+
+    .vp {
+        padding: 1px 1px;
+        font-size: 14px;
+    }
+
+    .gt {
+        padding: 1px 1px;
+        font-size: 14px;
+    }  
+}
+   .sem {
+        animation: slider 1s;
+        width: 100%;
+        padding:20px 
+    }
+    @keyframes slider {
+    0% {
+        transform: translateY(300px);
+        opacity: 0
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
