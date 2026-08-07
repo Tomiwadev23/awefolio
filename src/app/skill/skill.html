@@ -13,33 +13,43 @@
                     </h2>
                 </div>
             </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 reveal">
+                @for (slide of slides; track slide.id) {
 
-            <div class="hh grid grid-cols-2 gap-2 reveal ">
-                @for(slide of slides;track slide.id){
                 <div
-                    class="bg-white/10 backdrop-blur-lg w-fit h-fit rounded-md flex flex-col p-4 gap-2 border border-gray-600">
-                    <div class="  w-full h-50 bg-white/5 backdrop-blur-lg rounded-md items-center"
-                        [style.background-image]="'url(' + slide.image + ')'">
+                    class="bg-white/10 backdrop-blur-lg w-full h-full rounded-md flex flex-col p-4 gap-3 border border-gray-600">
 
+                    <!-- Image -->
+                    <div class="w-full h-64 md:h-72 overflow-hidden rounded-md">
+                        <img [src]="slide.image" [alt]="slide.name" class="w-full h-full object-cover">
                     </div>
-                    <div class="flex flex-col gap-1">
-                        <span class="font-semibold text-[25px] text-white">{{slide.name}}</span>
-                        <p class="text-gray-400">
-                            {{slide.about}}
+
+                    <!-- Content -->
+                    <div class="flex flex-col flex-1 gap-2">
+
+                        <span class="font-semibold text-[25px] text-white">
+                            {{ slide.name }}
+                        </span>
+
+                        <p class="text-gray-400 flex-1">
+                            {{ slide.about }}
                         </p>
-                        <button class="bg-blue-700 text-white p- w-full rounded-lg flex items-center justify-center p-3"
-                            (click)="this.modalService.openModal(slide.image)">
+
+                        <button
+                            class="bg-blue-700 text-white w-full rounded-lg flex items-center justify-center p-3 mt-2"
+                            (click)="modalService.openModal(slide.image)">
                             Live demo
                         </button>
+
                     </div>
 
                 </div>
-             
+
                 }
-                
-
-
             </div>
+            ```
+
         </div>
     </div>
 </section>

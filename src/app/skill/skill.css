@@ -26,7 +26,6 @@
 }
 
 .bge {
-    background-image: url('https://i.pinimg.com/736x/75/11/c0/7511c0b10baebeb39fa197c6a5b49604.jpg');
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
@@ -36,4 +35,8 @@
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
+}
+.img{
+    object-fit: cover;
+    object-position: center;
 }
