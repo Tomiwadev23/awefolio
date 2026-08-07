@@ -34,7 +34,7 @@
         @if(modalService.selectedProject()){
         <div #galleryContainer class="bg- w-full h-full rounded-2xl">
             <a [href]="modalService.selectedProject()">
-                <img [src]="modalService.selectedProject()" alt="project images" class=" imgg object-cover rounded-xl cursor-pointer" />
+                <img [src]="modalService.selectedProject()" alt="project images" class=" imgg w-full h-full object-cover rounded-xl cursor-pointer" />
             </a>
         </div>
         }
